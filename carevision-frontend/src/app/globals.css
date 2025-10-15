@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ✅ Use normal CSS instead of @apply */
+body {
+  background-color: #f8fafc; /* same as bg-gray-50 */
+  color: #1f2937;            /* same as text-gray-800 */
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
